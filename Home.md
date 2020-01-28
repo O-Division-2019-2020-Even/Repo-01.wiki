@@ -5,18 +5,18 @@
 # 1.1 Questions and Answers:
 
 \Sl.No.\Question\Answer\Objective/Function/Constraint\
-\-------------\--------\------\-----------------------------\
-\1.\Should the bot be time specific?\Yes\Objective\Objective\
-\2.\What tune should the bot play?\"Happy birthday"\Objective\
-\3.\Which instrument should the bot play?\Jal Tarang\Objective\
-\4.\What is the time limit to complete the project?\12 weeks\Constraint\
-\5.\What is the main resource that we are using?\Arduino kit\Constraint\
-\6.\What does the musical instrument consist of?\Ceramic bowls\Constraint\
-\7.\How much can bot cost?\Around 3000\Constraint\Constraint\
-\8.\Is the bot supposed to move?\The machine should be movable\Constraint\
-\9.\What is the main function of the bot?\To play music within a specific time\Function\
-\10.\Should the bot be able to detect the position of the ceramic bowls by itself?\Yes\Function\
-\11.\Should the bot hit the bowl with a desired intensity?\Yes\\Function\
+\\-------------\--------\------\-----------------------------\
+\\1.\\Should the bot be time specific?\Yes\Objective\Objective\
+\\2.\\What tune should the bot play?\"Happy birthday"\Objective\
+\\3.\\Which instrument should the bot play?\Jal Tarang\Objective\
+\\4.\\What is the time limit to complete the project?\12 weeks\Constraint\
+\\5\.\\What is the main resource that we are using?\Arduino kit\Constraint\
+\\6.\\What does the musical instrument consist of?\Ceramic bowls\Constraint\
+\\7.\\How much can bot cost?\Around 3000\Constraint\Constraint\
+\\8.\\Is the bot supposed to move?\The machine should be movable\Constraint\
+\\9.\\What is the main function of the bot?\To play music within a specific time\Function\
+\\10.\\Should the bot be able to detect the position of the ceramic bowls by itself?\Yes\Function\
+\\11.\\Should the bot hit the bowl with a desired intensity?\Yes\\Function\
 
 ## 1.2 Basic Survey and Requirements:
 
