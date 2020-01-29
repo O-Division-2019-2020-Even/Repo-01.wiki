@@ -59,14 +59,23 @@ This drumming robot consists of two drumsticks controlled by an Arduino, and all
  |5.|Circuit Board|Base plate insulating material separated from the conductive copper foil surface layer.|www.technopedia.com|
  |6.|2 channel relay|A relay is defined as an electrically operated switch; their main use is controlling circuits by a low-power signal or when several circuits must be controlled by one signal.|www.geeetech.com| 
  ## Places for Observation
+
  Local Market:
+
  1..Eleckzone : Near KLE Technological University, Vidyanagar, Hubli
+
  2.Tweaklabs :  KLE Technological University campus, Hubli
+
  3.Core Technologies:Vidyanagar,Hubli
+
  Online market:
+
  1.www.electronicscomp.com
+
  2.www.robomart.com
+
  3.www.amazon.in
+
  4.www.alibaba.com
  
  
