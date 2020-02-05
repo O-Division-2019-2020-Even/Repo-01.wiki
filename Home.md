@@ -1,5 +1,7 @@
 # **1. **PROBLEM DEFINITION****
-**NEED STATEMENT**:**For an upcoming event at KLE TECH, there is a need for a robot which can play musical instruments to entertain the audience.**
+***
+
+**NEED STATEMENT**: **For an upcoming event at KLE TECH, there is a need for a robot which can play musical instruments to entertain the audience.**
 ***
  
 # 1.1 Questions and Answers:
