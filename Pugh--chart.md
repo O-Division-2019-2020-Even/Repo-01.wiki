@@ -31,7 +31,7 @@ The selected design concept is 04.
 * Readily available components.
 * Construction may require lesser time.
 * Easily movable, with a proper grip.
-* Less complex 
+* Less complex.
 
 
 
