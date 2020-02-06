@@ -30,6 +30,7 @@ The selected design concept is 04.
 * Construction may require lesser time.
 * Easily movable, with a proper grip.
 * Less complex.
+* Smoother functioning 
 
 
 
