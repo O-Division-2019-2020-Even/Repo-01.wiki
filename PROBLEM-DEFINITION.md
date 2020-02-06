@@ -63,8 +63,8 @@ Design a musical bot which is able to play music, which is portable and user-fri
 |------|---------|
 |1.|On and Off button|
 |2.|Hit the bowl with a desired intensity and produce a tone of desired frequency|
-|3.|Detect the position of the ceramic bowls|
-|4.|Hitting the bowl horizontally and vertically|
+|3.|Horizontal and Vertical movement|
+|4.|Frame to hold all the components|
 
 
 ### Problem definition version 1.3: 
