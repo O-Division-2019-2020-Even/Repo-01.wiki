@@ -47,12 +47,11 @@ Design a musical bot which is able to play music, which is portable and user-fri
 
 |Sl.No.|Constraints|
 |------|-----------|
-|1.|Time limit=12 weeks|
-|2.|Cost=Around 3000 Rupees|
-|3.|Instrument=Ceramic bowls(Jal Tarang)|
-|4.|Non-toxic material|
-|5.|Dimensions=50x5x5 cubic cm approx.|
-|6.|Weight=3-5 kgs|
+|1.|Cost=Around 3000 Rupees|
+|2.|Instrument=Ceramic bowls(Jal Tarang)|
+|3.|Non-toxic material|
+|4.|Dimensions=50x5x5 cubic cm approx.|
+|5.|Weight=3-5 kgs|
 
 ### Problem definition version 1.2:
 Design a musical bot which is able to play music, which is portable and user-friendly. Bot must not exceed the volume of 1250 cubic cm, Budget should not exceed Rs. 3000 and it should play each tune for not more than 20 seconds.
