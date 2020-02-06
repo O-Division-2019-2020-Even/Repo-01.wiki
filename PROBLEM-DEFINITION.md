@@ -30,13 +30,15 @@
 |4.|Materials to be used|Materials used to build, must be non toxic, weight less and be easily available|
 |5.|Number of ceramic bowls to be used|Less than 8 bowls|
 
-## 1.3 Identifying Client's Objectives:
+## 1.3 Identifying  Objectives:
 
 |Sl.No.|Objectives|
 |------|----------|
-|1.|Time specific|
-|2.|Should play "Happy birthday"|
-|3.|Follow the instructions|
+|1.|User Interface|
+|2.|Aesthetically pleasing|
+|3.|Should play a melodious tune |
+|4.|Smooth functioning|
+|5.|Compact|
 
 ### Problem definition version 1.1: 
 Design a musical bot which is able to play music, which is portable and user-friendly.
@@ -46,13 +48,11 @@ Design a musical bot which is able to play music, which is portable and user-fri
 |Sl.No.|Constraints|
 |------|-----------|
 |1.|Time limit=12 weeks|
-|2.|Main resource=Arduino kit|
-|3.|Cost=Around 3000 Rupees|
-|4.|Instrument=Ceramic bowls(Jal Tarang)|
-|5.|Non-toxic material|
-|6.|Dimensions=50x5x5 cubic cm approx.|
-|7.|Weight=3-5 kgs|
-|8.|As compact as possible|
+|2.|Cost=Around 3000 Rupees|
+|3.|Instrument=Ceramic bowls(Jal Tarang)|
+|4.|Non-toxic material|
+|5.|Dimensions=50x5x5 cubic cm approx.|
+|6.|Weight=3-5 kgs|
 
 ### Problem definition version 1.2:
 Design a musical bot which is able to play music, which is portable and user-friendly. Bot must not exceed the volume of 1250 cubic cm, Budget should not exceed Rs. 3000 and it should play each tune for not more than 20 seconds.
@@ -61,10 +61,11 @@ Design a musical bot which is able to play music, which is portable and user-fri
 
 |Sl.No.|Functions|
 |------|---------|
-|1.|Play music|
-|2.|Detect the position of the ceramic bowls|
-|3.|Play each tone with a pause of 2 sec|
-|4.|Hit the bowl with a desired intensity and produce a tone of desired frequency|
+|1.|On and Off button|
+|2.|Hit the bowl with a desired intensity and produce a tone of desired frequency|
+|3.|Detect the position of the ceramic bowls|
+|4.|Hitting the bowl horizontally and vertically|
+
 
 ### Problem definition version 1.3: 
 Design a musical bot which is able to play music, which is portable and user-friendly. Bot must not exceed the volume of 1250 cubic cm, Budget should not exceed Rs. 3000 and it should play each tune for not more than 20 seconds. It should be able to give a 2 sec pause between 2 notes. It should be as compact as possible. The bot should not exceed this specified frequency of hitting the ceramic bowls containing the water. The time limit for the construction of the bot should not exceed 12 weeks.
