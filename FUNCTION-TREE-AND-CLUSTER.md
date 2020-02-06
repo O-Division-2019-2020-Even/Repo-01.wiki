@@ -1,6 +1,7 @@
 # FUNCTION TREE:
 
-![image](https://user-images.githubusercontent.com/59930289/73906997-d1486e00-48ca-11ea-945c-a6dce1fae0ab.png)
+![image](https://user-images.githubusercontent.com/59931219/73955265-1602f200-4929-11ea-89ab-c08b15ad79a4.png)
+
 
 # CLUSTER:
 
