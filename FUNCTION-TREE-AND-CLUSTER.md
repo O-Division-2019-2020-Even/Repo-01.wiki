@@ -4,4 +4,4 @@
 
 # CLUSTER:
 
-![image](https://user-images.githubusercontent.com/59930289/73907160-4f0c7980-48cb-11ea-93de-8655e0474a49.png)
+![image](https://user-images.githubusercontent.com/59931219/73954839-6594ee00-4928-11ea-92a4-247815a15f15.png)
