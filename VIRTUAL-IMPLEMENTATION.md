@@ -1,6 +1,6 @@
 # **1. 3-D Model of Subsystem:**
 
-## 1. User interface:
+## 1. User interface
 
 ## 2. Horizontal movement:
 ![image](https://user-images.githubusercontent.com/59931219/74867584-efa67300-537a-11ea-991f-23fafbc712fb.png)
