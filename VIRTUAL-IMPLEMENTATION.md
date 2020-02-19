@@ -12,7 +12,7 @@
 
 # **2. Bill Of Materials:**
  
-![image](https://user-images.githubusercontent.com/59931219/74866568-1a8fc780-5379-11ea-86eb-aeaf5a129b56.png)
+![image](https://user-images.githubusercontent.com/59931219/74868142-d18d4280-537b-11ea-88fd-926b7bb9d5c2.png)
 
 
 # **3. Circuit Diagram:**
