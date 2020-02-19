@@ -31,6 +31,8 @@
 
 ## 1. User input
 
+![image](https://user-images.githubusercontent.com/59955464/74861271-157a4a80-5370-11ea-8db9-b116b96597f3.png)
+
 ## 2. Horizontal movement
 
 ## 3.Vertical movement 
