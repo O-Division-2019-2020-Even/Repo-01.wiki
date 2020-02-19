@@ -33,7 +33,7 @@
 
 ## 1. User input
 
-![image](https://user-images.githubusercontent.com/59955464/74861271-157a4a80-5370-11ea-8db9-b116b96597f3.png)
+![image](https://user-images.githubusercontent.com/59955464/74865520-3d20e100-5377-11ea-9257-4170b8df407f.png)
 
 ## 2. Horizontal movement
 
