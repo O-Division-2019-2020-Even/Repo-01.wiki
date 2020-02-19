@@ -1,6 +1,6 @@
-# 1. 3 D Model of Subsystem
+# 1. 3-D Model of Subsystem:
 
-## 1. User input
+## 1. User interface
 
 ## 2. Horizontal movement
 
@@ -8,13 +8,14 @@
 ![](https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/subsystem.PNG)
 
 
-# 2. Bill Of Materials
+# 2. Bill Of Materials:
  
+![image](https://user-images.githubusercontent.com/59931219/74866568-1a8fc780-5379-11ea-86eb-aeaf5a129b56.png)
 
 
-# 3. Circuit Diagram
+# 3. Circuit Diagram:
 
-## 1. User input
+## 1. User interface
 
 ![image](https://user-images.githubusercontent.com/59955464/74862725-a6eabc00-5372-11ea-9bd9-adbdc37b708e.png)
 
@@ -24,9 +25,9 @@
 ## 3.Vertical movement 
 ![](https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/circuit.PNG)
 
-# 4.Flow Chart 
+# 4.Flow Chart: 
 
-## 1. User input
+## 1. User interface
 
 ![image](https://user-images.githubusercontent.com/59955464/74865520-3d20e100-5377-11ea-9257-4170b8df407f.png)
 
