@@ -1,4 +1,4 @@
-# 1. 3 D Model of Subsyetm
+# 1. 3 D Model of Subsystem
 
 ## 1. User input
 
@@ -16,7 +16,7 @@
 ## 3.Vertical movement 
 
 
-# 3. Circuit Diagaram
+# 3. Circuit Diagram
 
 ## 1. User input
 
