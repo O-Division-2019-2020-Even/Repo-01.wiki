@@ -4,7 +4,7 @@
 
 ## 2. Horizontal movement:
 ![image](https://user-images.githubusercontent.com/59931219/74867584-efa67300-537a-11ea-991f-23fafbc712fb.png)
-![image](https://user-images.githubusercontent.com/59930289/74895899-dfad8400-53b8-11ea-923e-69ea42b34eaa.png)
+
 
 
 
@@ -39,6 +39,8 @@
 ![image](https://user-images.githubusercontent.com/59955464/74865520-3d20e100-5377-11ea-9257-4170b8df407f.png)
 
 ## 2. Horizontal movement:
+![image](https://user-images.githubusercontent.com/59930289/74895899-dfad8400-53b8-11ea-923e-69ea42b34eaa.png)
+
 
 ## 3.Vertical movement:
 ![](https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/flwchart3.PNG)
