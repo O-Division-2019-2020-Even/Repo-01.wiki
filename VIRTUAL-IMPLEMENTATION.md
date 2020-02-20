@@ -4,6 +4,8 @@
 
 ## 2. Horizontal movement:
 ![image](https://user-images.githubusercontent.com/59931219/74867584-efa67300-537a-11ea-991f-23fafbc712fb.png)
+![image](https://user-images.githubusercontent.com/59930289/74895899-dfad8400-53b8-11ea-923e-69ea42b34eaa.png)
+
 
 
 ## 3.Vertical movement: 
