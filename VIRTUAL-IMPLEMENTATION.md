@@ -19,7 +19,7 @@
 ## 2.Horizontal and Vertical Movement
 ![image](https://user-images.githubusercontent.com/59931219/74868142-d18d4280-537b-11ea-88fd-926b7bb9d5c2.png)
 ## 3.Vertical Movement
-
+![](https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/bom.PNG)
 
 # **3. Circuit Diagram:**
 
