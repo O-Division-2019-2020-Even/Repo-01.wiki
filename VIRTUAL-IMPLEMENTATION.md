@@ -18,6 +18,7 @@
 ![image](https://user-images.githubusercontent.com/59955464/74869893-d1db0d00-537e-11ea-930c-0ce269e3f7bd.png)
 ## 2.Horizontal and Vertical Movement
 ![image](https://user-images.githubusercontent.com/59931219/74868142-d18d4280-537b-11ea-88fd-926b7bb9d5c2.png)
+## 3.Vertical Movement
 
 
 # **3. Circuit Diagram:**
