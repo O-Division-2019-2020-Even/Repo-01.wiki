@@ -41,8 +41,9 @@
 ## 1. User interface:
 ![image](https://user-images.githubusercontent.com/59955464/74865520-3d20e100-5377-11ea-9257-4170b8df407f.png)
 
-## 2. Horizontal movement:
-![image](https://user-images.githubusercontent.com/59930289/74895899-dfad8400-53b8-11ea-923e-69ea42b34eaa.png)
+## 2. Horizontal movement
+![image](https://user-images.githubusercontent.com/59930289/75947978-25457300-5ec8-11ea-8aa8-0b29448ef776.png)
+
 
 
 ## 3.Vertical movement:
