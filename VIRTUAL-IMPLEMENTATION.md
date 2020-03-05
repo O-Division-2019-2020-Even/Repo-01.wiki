@@ -17,7 +17,7 @@
 ## 1. User Interface 
 ![image](https://user-images.githubusercontent.com/59955464/74869893-d1db0d00-537e-11ea-930c-0ce269e3f7bd.png)
 ## 2.Horizontal Movement
-![image](https://user-images.githubusercontent.com/59930289/75936557-7e9daa00-5ea8-11ea-95c2-9f0c029d82d9.png)
+![image](https://user-images.githubusercontent.com/59930289/75943574-5e2b1b00-5ebb-11ea-8b7c-12f7a66429f8.png)
 
 ## 3.Vertical Movement
 ![](https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/bom.PNG)
