@@ -21,7 +21,7 @@
 
 
 ## 3.Vertical Movement
-![](https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/bom.PNG)
+
 
 # **3. Circuit Diagram:**
 
