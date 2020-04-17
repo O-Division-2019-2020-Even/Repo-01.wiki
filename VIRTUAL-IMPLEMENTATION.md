@@ -18,7 +18,7 @@
 ![image](https://user-images.githubusercontent.com/59955464/74869893-d1db0d00-537e-11ea-930c-0ce269e3f7bd.png)
 ## 2.Horizontal Movement
 ![image](https://user-images.githubusercontent.com/59930289/75945595-b7e21400-5ec0-11ea-921f-7596df63d826.png)
-
+![](https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/final%20ss.iam)
 
 ## 3.Vertical Movement
 ![](https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/bom2.PNG)
