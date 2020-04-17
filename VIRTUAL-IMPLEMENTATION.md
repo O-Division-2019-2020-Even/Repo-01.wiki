@@ -41,6 +41,7 @@
 ![image](https://user-images.githubusercontent.com/59955464/79542315-0d593580-80a9-11ea-97d8-ee991b2f41a0.png)
 
 ## 2. Horizontal movement
+![image](https://user-images.githubusercontent.com/59930289/79546618-58c31200-80b0-11ea-95d7-c9b475734984.png)
 
 
 
