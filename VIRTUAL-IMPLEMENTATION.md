@@ -10,7 +10,7 @@
 
 ## 3.Vertical movement: 
 ![](https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/v%20m%20subsystem.PNG)
-[https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/final%20ss.iam](3d  model)
+[https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/final%20ss.iam]
 
 # **2. Bill Of Materials:**
 
