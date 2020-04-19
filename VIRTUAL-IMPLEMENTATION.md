@@ -10,6 +10,7 @@
 
 ## Final model
 ![](https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/finalassembly1.PNG)
+![](https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/finalassembly2.PNG)
 # **2. Bill Of Materials:**
    ![image](https://user-images.githubusercontent.com/59930289/79685290-5352fc80-8255-11ea-975f-d05a3ac78b73.png)
 
