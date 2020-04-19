@@ -13,14 +13,8 @@
 
 
 # **2. Bill Of Materials:**
+   ![image](https://user-images.githubusercontent.com/59930289/79685290-5352fc80-8255-11ea-975f-d05a3ac78b73.png)
 
-## 1. User Interface 
-![image](https://user-images.githubusercontent.com/59955464/74869893-d1db0d00-537e-11ea-930c-0ce269e3f7bd.png)
-## 2.Horizontal Movement
-![image](https://user-images.githubusercontent.com/59930289/79543437-14814300-80ab-11ea-8de5-f3a30437aefc.png)
-
-## 3.Vertical Movement
-![](https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/bom2.PNG)
 
 # **3. Circuit Diagram:**
 
