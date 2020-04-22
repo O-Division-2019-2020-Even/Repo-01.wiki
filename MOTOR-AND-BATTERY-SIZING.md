@@ -1,15 +1,15 @@
 ## Motor sizing
-Mass of the bot=380 g
-radius=3 cm
-factor of safety=1.5
+* Mass of the bot=380 g
+* radius=3 cm
+* factor of safety=1.5
 
-Torque= m*g*r*fs
-       = 0.380*10*3*1.5
-       = 17.1 kg-cm
-For 1 DC motor
-Torque= 11.4 kg-cm
-Therefore for 4 DC motors
-Torque= 17.1/4 =4.27 kg-cm
+* Torque= m*g*r*fs
+*        = 0.380*10*3*1.5
+*        = 17.1 kg-cm
+* For 1 DC motor
+* Torque= 11.4 kg-cm
+* Therefore for 4 DC motors
+* Torque= 17.1/4 =4.27 kg-cm
 
 Therefore the rpm of the motor used must be approximately 60 rpm.
 
