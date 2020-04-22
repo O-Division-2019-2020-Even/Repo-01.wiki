@@ -1,8 +1,26 @@
 # **1. 3-D Model of Subsystem:**
 
+
+
 ## 1. User interface
 
 ## 2. Horizontal movement:
+base : https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/base.ipt
+
+body : https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/body1.ipt
+
+clamp: https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/clamp2.ipt
+
+final model : https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/final%20ss.iam
+
+pinion: https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/pinion.ipt
+
+rack: https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/rack.ipt
+
+servo: https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/servomotor.ipt
+
+stick:https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/stik.ipt
+
 ![image](https://user-images.githubusercontent.com/59931219/74867584-efa67300-537a-11ea-991f-23fafbc712fb.png)
 
 ## 3.Vertical movement: 
