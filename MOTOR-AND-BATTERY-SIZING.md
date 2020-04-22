@@ -6,5 +6,5 @@ Torque= m*g*r
        = 380*0.001*10*7
        = 2.66 kg-cm
 
-Therefore the rpm of the battery used must be less than 60 rpm.
+Therefore the rpm of the motor used must be less than 60 rpm.
  
