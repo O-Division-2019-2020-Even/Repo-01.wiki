@@ -21,6 +21,8 @@ servo: https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/servomot
 
 stick:https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/stik.ipt
 
+Jaltarangbot:https://github.com/O-Division-2019-2020-Even/Repo-01/blob/master/jaltarangbot.iam
+
 ![image](https://user-images.githubusercontent.com/59931219/74867584-efa67300-537a-11ea-991f-23fafbc712fb.png)
 
 ## 3.Vertical movement: 
